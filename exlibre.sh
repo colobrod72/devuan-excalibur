@@ -8,7 +8,8 @@ cat <<EOF | sudo tee /etc/apt/sources.list.d/xlibre-debian.sources
 Types: deb
 URIs: https://xlibre-debian.github.io/devuan/
 Suites: main
-Components: testing
+Components: stable
+Architectures: amd64 arm64
 Signed-By: /usr/share/keyrings/NexusSfan.pgp
 EOF
 sudo apt-get update
