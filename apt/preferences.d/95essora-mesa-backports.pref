@@ -1,0 +1,6 @@
+# Essora Eos: priorizar solo bibliotecas Mesa fundamentales para XLibre.
+# No usar src:mesa:any, porque algunos extras de video de Backports
+# pueden depender de una version incompatible de mesa-libgallium.
+Package: mesa-libgallium libgl1-mesa-dri libglx-mesa0 libegl-mesa0 libgbm1 mesa-common-dev mesa-vulkan-drivers libglapi-mesa
+Pin: release n=excalibur-backports
+Pin-Priority: 650

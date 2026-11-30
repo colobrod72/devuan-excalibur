@@ -1,0 +1,16 @@
+deb http://deb.devuan.org/merged/ excalibur contrib main  
+deb-src http://deb.devuan.org/merged/ excalibur contrib main  
+
+# deb http://us.deb.devuan.org/merged/ excalibur-security main non-free-firmware 
+# deb-src http://us.deb.devuan.org/merged/ excalibur-security main non-free-firmware 
+
+# deb http://us.deb.devuan.org/merged/ excalibur-updates main non-free-firmware 
+# deb-src http://us.deb.devuan.org/merged/ excalibur-updates main non-free-firmware 
+
+# backports
+# deb http://deb.devuan.org/merged/ excalibur-backports main 
+# deb http://us.deb.devuan.org/merged/ excalibur-backports main non-free-firmware 
+# deb-src http://us.deb.devuan.org/merged/ excalibur-backports main non-free-firmware 
+
+
+

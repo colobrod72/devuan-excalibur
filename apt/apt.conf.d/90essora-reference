@@ -1,0 +1,13 @@
+APT::Install-Recommends "false";
+APT::Install-Suggests "false";
+Acquire::Retries "3";
+Dpkg::Use-Pty "0";
+// DEBIAN_FRONTEND=noninteractive only silences debconf.  It does NOT cover
+// dpkg's own conffile prompt, so a package whose conffile already exists on
+// disk stops the build with "end of file on stdin at conffile prompt".
+// This is the standard Debian unattended pair: take the default action where
+// dpkg offers one, otherwise keep the file already on disk.
+Dpkg::Options {
+  "--force-confdef";
+  "--force-confold";
+};
